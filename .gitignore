@@ -1,0 +1,11 @@
+node_modules/
+
+main.js
+
+flomo_export_unpacked/
+obsidian_import/
+flomo@flytang-20260324.zip
+import_flomo_to_obsidian.py
+
+.DS_Store
+Thumbs.db
